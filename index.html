@@ -1,0 +1,382 @@
+﻿<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kepyklėlė BANDĖ · Palanga</title>
+  <meta name="description" content="Konditerijos kepyklėlė BANDĖ Palangoje. Švieži kepiniai, kruasanai, plikyti žiedeliai, tortai ir puiki kava. Jūratės g. 42A, Palanga." />
+
+  <!-- ===== Open Graph (Facebook, WhatsApp, LinkedIn ir kt.) ===== -->
+  <!-- SVARBU: pakeiskite „tavo-domenas.lt" į tikrą svetainės adresą, kai ją paskelbsite -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="Kepyklėlė BANDĖ · Palanga" />
+  <meta property="og:description" content="Konditerijos kepyklėlė BANDĖ Palangoje. Švieži kepiniai, kruasanai, plikyti žiedeliai, tortai ir puiki kava." />
+  <meta property="og:image" content="https://kepyklele-bande.lt/og-image.jpg" />
+  <meta property="og:url" content="https://kepyklele-bande.lt" />
+  <meta property="og:locale" content="lt_LT" />
+  <meta property="og:site_name" content="Kepyklėlė BANDĖ" />
+
+  <!-- ===== Twitter Card ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kepyklėlė BANDĖ · Palanga" />
+  <meta name="twitter:description" content="Konditerijos kepyklėlė BANDĖ Palangoje. Švieži kepiniai, kruasanai, plikyti žiedeliai, tortai ir puiki kava." />
+  <meta name="twitter:image" content="https://kepyklele-bande.lt/og-image.jpg" />
+
+  <!-- ===== Schema.org (Google struktūriniai duomenys: žvaigždutės, adresas, laikas) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Kepyklėlė BANDĖ",
+    "image": "https://kepyklele-bande.lt/og-image.jpg",
+    "telephone": "+37061881715",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jūratės g. 42A",
+      "addressLocality": "Palanga",
+      "postalCode": "00132",
+      "addressCountry": "LT"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "08:00",
+      "closes": "20:00"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "373"
+    },
+    "url": "https://kepyklele-bande.lt"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Kepyklėlė BANDĖ">
+        <img class="nav__logo" src="logo.jpg" alt="Kepyklėlė BANDĖ" />
+      </a>
+      <nav class="nav__links" aria-label="Pagrindinė navigacija">
+        <a href="#meniu" data-edit="navMeniu" data-edit-group="Navigacija" data-edit-label="Meniu nuoroda">Meniu</a>
+        <a href="#istorija" data-edit="navApie" data-edit-group="Navigacija" data-edit-label="Apie nuoroda">Apie</a>
+        <a href="#atsiliepimai" data-edit="navAtsiliepimai" data-edit-group="Navigacija" data-edit-label="Atsiliepimų nuoroda">Atsiliepimai</a>
+        <a href="#rasti" data-edit="navRasti" data-edit-group="Navigacija" data-edit-label="Rasti nuoroda">Rasti mus</a>
+      </nav>
+      <a href="https://www.google.com/maps/search/?api=1&query=Jūratės+g.+42A+Palanga" class="nav__cta" data-map-link target="_blank" rel="noopener" data-edit="navCta" data-edit-group="Navigacija" data-edit-label="Mygtukas (viršuje)">Atidaryti žemėlapyje</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero__media" aria-hidden="true">
+      <img src="hero.jpg" alt="" />
+      <div class="hero__scrim"></div>
+    </div>
+    <div class="hero__content">
+      <p class="eyebrow eyebrow--light" data-edit="heroEyebrow" data-edit-group="Herojus (viršus)" data-edit-label="Antraštėlė">Konditerijos kepyklėlė · Palanga</p>
+      <h1 class="hero__title" data-edit="heroTitle" data-edit-group="Herojus (viršus)" data-edit-label="Didžioji antraštė">Kepta ryte,<br />su meile.</h1>
+      <p class="hero__lede" data-edit="heroLede" data-edit-group="Herojus (viršus)" data-edit-label="Įžanginis tekstas">
+        Maža Palangos kepyklėlė, kurioje kiekvienas grybukas, žiedelis ir
+        tortas gimsta rankomis — iš tikro sviesto, kantrybės ir geros nuotaikos.
+      </p>
+      <div class="hero__actions">
+        <a href="#meniu" class="btn btn--solid" data-edit="heroBtn1" data-edit-group="Herojus (viršus)" data-edit-label="Mygtukas 1">Peržiūrėti meniu</a>
+        <a href="#rasti" class="btn btn--ghost" data-edit="heroBtn2" data-edit-group="Herojus (viršus)" data-edit-label="Mygtukas 2">Kaip mus rasti</a>
+      </div>
+      <div class="hero__rating">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <strong data-edit="heroRating" data-edit-group="Herojus (viršus)" data-edit-label="Įvertinimas">4,6</strong>
+        <span class="hero__rating-count" data-edit="heroRatingCount" data-edit-group="Herojus (viršus)" data-edit-label="Atsiliepimų skaičius">373 Google atsiliepimai</span>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Grybukai</span><span>·</span>
+      <span>Plikyti žiedeliai</span><span>·</span>
+      <span>Matcha</span><span>·</span>
+      <span>Juoda kava</span><span>·</span>
+      <span>Tortai</span><span>·</span>
+      <span>Šviežios bandelės</span><span>·</span>
+      <span>Grybukai</span><span>·</span>
+      <span>Plikyti žiedeliai</span><span>·</span>
+      <span>Matcha</span><span>·</span>
+      <span>Juoda kava</span><span>·</span>
+      <span>Tortai</span><span>·</span>
+      <span>Šviežios bandelės</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ===== INTRO ===== -->
+  <section class="intro">
+    <div class="intro__grid">
+      <div class="intro__lead">
+        <p class="eyebrow" data-edit="introEyebrow" data-edit-group="Įžanga" data-edit-label="Antraštėlė">Nuo 08:00 iki 20:00</p>
+        <h2 class="intro__title" data-edit="introTitle" data-edit-group="Įžanga" data-edit-label="Antraštė">
+          Kvapas, dėl kurio<br />verta pabusti anksčiau.
+        </h2>
+      </div>
+      <div class="intro__body">
+        <p data-edit="introBody" data-edit-group="Įžanga" data-edit-label="Tekstas">
+          BANDĖ — tai vieta, kur kepiniai kvepia dar prieš atidarant duris.
+          Dirbame su sezoniniais produktais, keptume mažomis partijomis ir
+          niekur neskubame — todėl tešla būna tokia, kokios ir turi būti.
+        </p>
+        <ul class="intro__points">
+          <li><strong data-edit="introPoint1a" data-edit-group="Įžanga" data-edit-label="Punktas 1 (paryškintas)">Kepama vietoje</strong> <span data-edit="introPoint1b" data-edit-group="Įžanga" data-edit-label="Punktas 1 (tekstas)">kiekvieną rytą</span></li>
+          <li><strong data-edit="introPoint2a" data-edit-group="Įžanga" data-edit-label="Punktas 2 (paryškintas)">Tikras sviestas</strong> <span data-edit="introPoint2b" data-edit-group="Įžanga" data-edit-label="Punktas 2 (tekstas)">, be skubos ir mišinukų</span></li>
+          <li><strong data-edit="introPoint3a" data-edit-group="Įžanga" data-edit-label="Punktas 3 (paryškintas)">Draugiška gyvūnams</strong> <span data-edit="introPoint3b" data-edit-group="Įžanga" data-edit-label="Punktas 3 (tekstas)">— prie durų bliūdelis vandens</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu" id="meniu">
+    <div class="section-head">
+      <p class="eyebrow" data-edit="menuEyebrow" data-edit-group="Meniu" data-edit-label="Antraštėlė">Meniu</p>
+      <h2 class="section-title" data-edit="menuTitle" data-edit-group="Meniu" data-edit-label="Antraštė">Populiariausi kepiniai</h2>
+      <p class="section-sub" data-edit="menuSub" data-edit-group="Meniu" data-edit-label="Paantraštė">
+        Vitrina keičiasi kasdien. Štai tai, ko svečiai grįžta paragauti vėl.
+      </p>
+    </div>
+
+    <div class="menu__grid">
+      <article class="card">
+        <div class="card__media">
+          <img src="kruasanai.jpg" alt="Kruasanai — švieži sviestiniai kruasanai" style="object-position: center 60%" />
+        </div>
+        <div class="card__body">
+          <span class="card__tag" data-edit="m1tag" data-edit-group="Meniu · Kortelė 1" data-edit-label="Žymė">Populiaru</span>
+          <h3 data-edit="m1title" data-edit-group="Meniu · Kortelė 1" data-edit-label="Pavadinimas">Grybukai</h3>
+          <p data-edit="m1desc" data-edit-group="Meniu · Kortelė 1" data-edit-label="Aprašymas">Meduoliniai sausainukai grybų formos — traškūs, prieskoniuoti, su glaistytomis kepurėlėmis. Ženkliausias namų skonis.</p>
+          <span class="card__price" data-edit="m1price" data-edit-group="Meniu · Kortelė 1" data-edit-label="Kaina">3,20 € / 100 g</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img src="ziedeliai.jpg" alt="Plikyti žiedeliai" style="object-position: center 66%" />
+        </div>
+        <div class="card__body">
+          <span class="card__tag" data-edit="m2tag" data-edit-group="Meniu · Kortelė 2" data-edit-label="Žymė">Populiaru</span>
+          <h3 data-edit="m2title" data-edit-group="Meniu · Kortelė 2" data-edit-label="Pavadinimas">Plikyti žiedeliai</h3>
+          <p data-edit="m2desc" data-edit-group="Meniu · Kortelė 2" data-edit-label="Aprašymas">Lengvutė plikyta tešla su švelniu kremu — subyra vos paėmus.</p>
+          <span class="card__price" data-edit="m2price" data-edit-group="Meniu · Kortelė 2" data-edit-label="Kaina">2,50 €</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img src="matcha.jpg" alt="Matcha latte puodelyje" />
+        </div>
+        <div class="card__body">
+          <span class="card__tag" data-edit="m3tag" data-edit-group="Meniu · Kortelė 3" data-edit-label="Žymė">Svečių favoritas</span>
+          <h3 data-edit="m3title" data-edit-group="Meniu · Kortelė 3" data-edit-label="Pavadinimas">Matcha</h3>
+          <p data-edit="m3desc" data-edit-group="Meniu · Kortelė 3" data-edit-label="Aprašymas">Puikaus skonio matcha, dėl kurios ją pamilsta net skeptikai.</p>
+          <span class="card__price" data-edit="m3price" data-edit-group="Meniu · Kortelė 3" data-edit-label="Kaina">4,00 €</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img src="kava.jpg" alt="Puodelis juodos kavos" />
+        </div>
+        <div class="card__body">
+          <span class="card__tag" data-edit="m4tag" data-edit-group="Meniu · Kortelė 4" data-edit-label="Žymė">Kava</span>
+          <h3 data-edit="m4title" data-edit-group="Meniu · Kortelė 4" data-edit-label="Pavadinimas">Juoda kava</h3>
+          <p data-edit="m4desc" data-edit-group="Meniu · Kortelė 4" data-edit-label="Aprašymas">„Puiki juoda kava!“ — kaip sako patys svečiai. Tinka prie visko.</p>
+          <span class="card__price" data-edit="m4price" data-edit-group="Meniu · Kortelė 4" data-edit-label="Kaina">2,20 €</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img src="tortai.jpg" alt="Šventinis tortas su uogomis" />
+        </div>
+        <div class="card__body">
+          <span class="card__tag" data-edit="m5tag" data-edit-group="Meniu · Kortelė 5" data-edit-label="Žymė">Užsakoma</span>
+          <h3 data-edit="m5title" data-edit-group="Meniu · Kortelė 5" data-edit-label="Pavadinimas">Tortai</h3>
+          <p data-edit="m5desc" data-edit-group="Meniu · Kortelė 5" data-edit-label="Aprašymas">Gimtadieniui ar tiesiog dienai pagražinti — pagaminame pagal jus.</p>
+          <span class="card__price" data-edit="m5price" data-edit-group="Meniu · Kortelė 5" data-edit-label="Kaina">nuo 25 €</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media" style="aspect-ratio: 1 / 1">
+          <img src="bandeles.jpg" alt="Šviežios bandelės" style="object-position: center 45%" />
+        </div>
+        <div class="card__body">
+          <span class="card__tag" data-edit="m6tag" data-edit-group="Meniu · Kortelė 6" data-edit-label="Žymė">Kasdien</span>
+          <h3 data-edit="m6title" data-edit-group="Meniu · Kortelė 6" data-edit-label="Pavadinimas">Šviežios bandelės</h3>
+          <p data-edit="m6desc" data-edit-group="Meniu · Kortelė 6" data-edit-label="Aprašymas">Minkštos, ką tik iš krosnies. Geriausios su rytine kava.</p>
+          <span class="card__price" data-edit="m6price" data-edit-group="Meniu · Kortelė 6" data-edit-label="Kaina">nuo 1,50 €</span>
+        </div>
+      </article>
+    </div>
+
+    <p class="menu__note" data-edit="menuNote" data-edit-group="Meniu" data-edit-label="Pastaba po meniu">
+      Meniu keičiasi pagal sezoną ir dienos įkvėpimą. Užsukite — visada rasite ką nors naujo.
+    </p>
+  </section>
+
+  <!-- ===== STORY ===== -->
+  <section class="story" id="istorija">
+    <div class="story__media">
+      <img src="istorija.jpg" alt="Kepyklėlės BANDĖ interjeras" />
+    </div>
+    <div class="story__content">
+      <p class="eyebrow" data-edit="storyEyebrow" data-edit-group="Istorija" data-edit-label="Antraštėlė">Apie mus</p>
+      <h2 class="story__title" data-edit="storyTitle" data-edit-group="Istorija" data-edit-label="Antraštė">Maža kepyklėlė<br />su dideliu skoniu</h2>
+      <p data-edit="storyPara1" data-edit-group="Istorija" data-edit-label="Pastraipa 1">
+        BANDĖ prasidėjo nuo paprasto noro — kepti taip, kaip kepdavo namuose.
+        Be skubos, be dirbtinių pagreitinimų, tik iš gerų produktų ir su
+        nuoširdžiu aptarnavimu.
+      </p>
+      <p data-edit="storyPara2" data-edit-group="Istorija" data-edit-label="Pastraipa 2">
+        Šiandien esame viena mylimiausių Palangos kepyklėlių: svečiai giria
+        „fantastiškus kepinius“, „puikią juodą kavą“ ir malonias pardavėjas,
+        kurios visada nusišypso. O prie įėjimo — dubenėlis vandens ir
+        keturkojams svečiams.
+      </p>
+      <div class="story__stats">
+        <div><strong data-edit="stat1n" data-edit-group="Istorija" data-edit-label="Skaičius 1">4,6</strong><span data-edit="stat1l" data-edit-group="Istorija" data-edit-label="Etiketė 1">vidutinis įvertinimas</span></div>
+        <div><strong data-edit="stat2n" data-edit-group="Istorija" data-edit-label="Skaičius 2">373</strong><span data-edit="stat2l" data-edit-group="Istorija" data-edit-label="Etiketė 2">Google atsiliepimai</span></div>
+        <div><strong data-edit="stat3n" data-edit-group="Istorija" data-edit-label="Skaičius 3">06:00</strong><span data-edit="stat3l" data-edit-group="Istorija" data-edit-label="Etiketė 3">pirmi kepiniai</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="reviews" id="atsiliepimai">
+    <div class="section-head">
+      <p class="eyebrow" data-edit="reviewsEyebrow" data-edit-group="Atsiliepimai" data-edit-label="Antraštėlė">Ką sako svečiai</p>
+      <h2 class="section-title" data-edit="reviewsTitle" data-edit-group="Atsiliepimai" data-edit-label="Antraštė">Iš Google atsiliepimų</h2>
+    </div>
+    <div class="reviews__grid">
+      <figure class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <blockquote data-edit="r1text" data-edit-group="Atsiliepimai · 1" data-edit-label="Citata">
+          Puiki juoda kava! Puiki! Ir bandelės, ir visi kepiniai —
+          fantastiški, ir man kaip smaguriautojai :)
+        </blockquote>
+        <figcaption>
+          <span class="review__name" data-edit="r1name" data-edit-group="Atsiliepimai · 1" data-edit-label="Vardas">Gud On</span>
+        </figcaption>
+      </figure>
+
+      <figure class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <blockquote data-edit="r2text" data-edit-group="Atsiliepimai · 2" data-edit-label="Citata">
+          Tikrai didelis pasirinkimas įvairiausių desertų. Čia daroma
+          puikaus skonio matcha — po šitos ji atsidurs tavo topuose.
+        </blockquote>
+        <figcaption>
+          <span class="review__name" data-edit="r2name" data-edit-group="Atsiliepimai · 2" data-edit-label="Vardas">Kęstutis Semaška</span>
+        </figcaption>
+      </figure>
+
+      <figure class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <blockquote data-edit="r3text" data-edit-group="Atsiliepimai · 3" data-edit-label="Citata">
+          Draugiška gyvūnams vieta — prie įėjimo bliūdeliai su vandeniu.
+          Viskas šioje vietoje tobula: malonios pardavėjos, greitas aptarnavimas.
+        </blockquote>
+        <figcaption>
+          <span class="review__name" data-edit="r3name" data-edit-group="Atsiliepimai · 3" data-edit-label="Vardas">Aurelija T</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== FIND US ===== -->
+  <section class="find" id="rasti">
+    <div class="find__grid">
+      <div class="find__info">
+        <p class="eyebrow" data-edit="findEyebrow" data-edit-group="Kontaktai" data-edit-label="Antraštėlė">Užsukite</p>
+        <h2 class="section-title" data-edit="findTitle" data-edit-group="Kontaktai" data-edit-label="Antraštė">Rasite mus čia</h2>
+
+        <div class="find__block">
+          <h3 data-edit="findAddrTitle" data-edit-group="Kontaktai" data-edit-label="Adreso antraštė">Adresas</h3>
+          <p data-edit="findAddress" data-edit-group="Kontaktai" data-edit-label="Adresas (kelios eilutės)">Jūratės g. 42A<br />Palanga, 00132</p>
+        </div>
+
+        <div class="find__block">
+          <h3 data-edit="findHoursTitle" data-edit-group="Kontaktai" data-edit-label="Laiko antraštė">Darbo laikas</h3>
+          <p data-edit="findHours" data-edit-group="Kontaktai" data-edit-label="Darbo laikas">Kasdien · 08:00 – 20:00</p>
+        </div>
+
+        <div class="find__block">
+          <h3 data-edit="findContactTitle" data-edit-group="Kontaktai" data-edit-label="Kontaktų antraštė">Kontaktai</h3>
+          <p>
+            <a href="tel:+37061881715" data-tel-link data-edit="findPhone" data-edit-group="Kontaktai" data-edit-label="Telefonas">+370 618 81715</a><br />
+            <a href="https://www.facebook.com/p/Band%C4%97-Kepykl%C4%97l%C4%97-100091471012336/?locale=lt_LT" target="_blank" rel="noopener" data-edit="findFacebook" data-edit-group="Kontaktai" data-edit-label="Facebook (tekstas)">Facebook</a>
+          </p>
+        </div>
+
+        <div class="find__actions">
+          <a class="btn btn--solid" data-map-link href="https://www.google.com/maps/search/?api=1&query=Kepyklėlė+BANDĖ+Jūratės+g.+42A+Palanga" target="_blank" rel="noopener" data-edit="findBtn1" data-edit-group="Kontaktai" data-edit-label="Mygtukas 1">Atidaryti žemėlapyje</a>
+        </div>
+      </div>
+
+      <div class="find__map">
+        <iframe
+          title="BANDĖ žemėlapyje"
+          data-map
+          src="https://www.google.com/maps?q=J%C5%ABrat%C4%97s%20g.%2042A%2C%20Palanga&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img class="footer__logo" src="logo.jpg" alt="Kepyklėlė BANDĖ" />
+      </div>
+      <p class="footer__tag" data-edit="footerTag" data-edit-group="Poraštė" data-edit-label="Paantraštė">Konditerijos kepyklėlė · Palanga</p>
+      <nav class="footer__links" aria-label="Poraštės navigacija">
+        <a href="#meniu" data-edit="navMeniu" data-edit-group="Navigacija" data-edit-label="Meniu nuoroda">Meniu</a>
+        <a href="#istorija" data-edit="navApie" data-edit-group="Navigacija" data-edit-label="Apie nuoroda">Apie</a>
+        <a href="#atsiliepimai" data-edit="navAtsiliepimai" data-edit-group="Navigacija" data-edit-label="Atsiliepimų nuoroda">Atsiliepimai</a>
+        <a href="#rasti" data-edit="navRasti" data-edit-group="Navigacija" data-edit-label="Rasti nuoroda">Rasti mus</a>
+        <a href="privatumo-politika.html">Privatumo politika</a>
+      </nav>
+      <p class="footer__copy">© <span id="year"></span> <span data-edit="footerCopy" data-edit-group="Poraštė" data-edit-label="Autorystės tekstas">Kepyklėlė BANDĖ. Visos teisės saugomos.</span></p>
+    </div>
+  </footer>
+
+  <!-- All website text lives in content.js — edit that file to change wording. -->
+  <script src="content.js"></script>
+  <script src="render.js"></script>
+  <script src="script.js"></script>
+
+  <!-- ===== Slapukų (cookies) pranešimas ===== -->
+  <div id="cookie-banner" style="position:fixed;bottom:0;left:0;right:0;background:#2b211a;color:#f6efe4;padding:16px 20px;text-align:center;z-index:9999;font-size:14px;line-height:1.5;font-family:'Inter',sans-serif;box-shadow:0 -6px 24px rgba(0,0,0,.25);">
+    Šis puslapis naudoja slapukus (Google Maps, šriftai), kad veiktų tinkamai.
+    <a href="privatumo-politika.html" style="color:#c99a5b;text-decoration:underline;">Sužinoti daugiau</a>
+    <button onclick="document.getElementById('cookie-banner').style.display='none';localStorage.setItem('cookiesAccepted','true')" style="margin-left:12px;padding:8px 18px;background:#f6efe4;color:#2b211a;border:none;border-radius:999px;cursor:pointer;font-weight:500;font-family:inherit;">Sutinku</button>
+  </div>
+  <script>
+    if (localStorage.getItem('cookiesAccepted')) {
+      var cb = document.getElementById('cookie-banner');
+      if (cb) cb.style.display = 'none';
+    }
+  </script>
+</body>
+</html>
