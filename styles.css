@@ -442,6 +442,7 @@ a { color: inherit; }
 /* ===== RESPONSIVE ===== */
 @media (max-width: 900px) {
   .nav__links { display: none; }
+  .hero { padding-top: 7rem; }        /* palieka vietos plaukiojančiai juostai/logotipui */
   .intro__grid { grid-template-columns: 1fr; gap: 2rem; }
   .menu__grid { grid-template-columns: repeat(2, 1fr); }
   .card--feature { grid-column: span 2; }
